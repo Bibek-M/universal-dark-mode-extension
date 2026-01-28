@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Universal Dark Mode (Local)",
+  "version": "1.0",
+  "description": "Force dark mode on all websites",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
